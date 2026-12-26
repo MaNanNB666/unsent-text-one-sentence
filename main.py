@@ -1,4 +1,7 @@
-LINE = 'I still have your grey hoodie and I keep meaning to return it, but every time I pick it up I remember you laughing in my kitchen and I put it back.'
+LINE = "I typed 'text me when you're home safe' every night after we broke up, then deleted it and pretended I was very chill about us."
+
+assert 1 <= len(LINE) < 140
+assert LINE.count(".") == 1 and LINE.endswith(".")
 
 print(LINE)
 try:
